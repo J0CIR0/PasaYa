@@ -1,0 +1,6 @@
+C:\Users\Jose\Desktop\PasaYa\PasaYa\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\Jose\Desktop\PasaYa\PasaYa\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\Jose\Desktop\PasaYa\PasaYa\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Jose\Desktop\PasaYa\PasaYa\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Jose\Desktop\PasaYa\PasaYa\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\Jose\Desktop\PasaYa\PasaYa\CapaDatos\obj\Debug\CapaDatos.pdb

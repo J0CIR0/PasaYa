@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\capapresentacion\\pconfirmarcompra.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\pconfirmarcompra.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\capapresentacion\\plogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\plogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\jose\\desktop\\pasaya\\pasaya\\capapresentacion\\pconfirmarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\pconfirmarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\capapresentacion\\pconfirmarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\pconfirmarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\capapresentacion\\plogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E035F-18C9-4CBB-B077-D59022764AE4}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\plogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 143,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PConfirmarCompra.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PConfirmarCompra.Designer.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\PConfirmarCompra.Designer.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PConfirmarCompra.Designer.cs",
+              "RelativeToolTip": "CapaPresentacion\\PConfirmarCompra.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAnwGAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T10:30:11.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PLogin.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\PLogin.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PLogin.cs",
+              "RelativeToolTip": "CapaPresentacion\\PLogin.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIA6wCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T10:41:21.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PLogin.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\PLogin.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\PLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T10:41:21.009Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PConfirmarCompra.cs",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PConfirmarCompra.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\PConfirmarCompra.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PConfirmarCompra.cs",
+              "RelativeToolTip": "CapaPresentacion\\PConfirmarCompra.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAewE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T10:35:09.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PConfirmarCompra.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PConfirmarCompra.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\PConfirmarCompra.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\PasaYa\\PasaYa\\CapaPresentacion\\PConfirmarCompra.cs [Design]",
+              "RelativeToolTip": "CapaPresentacion\\PConfirmarCompra.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T10:21:18.255Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
